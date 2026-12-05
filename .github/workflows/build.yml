@@ -9,8 +9,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install pyinstaller requests pywin32 pycryptodome
-      - run: pyinstaller --onefile --noconsole --name SkinHack main.py
+      - run: pyinstaller --onefile --noconsole --name Droid main.py
       - uses: actions/upload-artifact@v4
         with:
-          name: SkinHack
-          path: dist/SkinHack.exe
+          name: Droid
+          path: dist/Droid.exe

